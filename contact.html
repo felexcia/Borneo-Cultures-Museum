@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Borneo Cultures Museum (IMD318 academic project)</title>
+<meta name="description" content="Contact details and enquiry form for Borneo Cultures Museum, Kuching.">
+<meta name="theme-color" content="#4A342A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%234A342A'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' fill='white' text-anchor='middle'%3EBCM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="site-header" id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="nav-inner">
+<a class="brand" href="index.html" aria-label="Borneo Cultures Museum – home"><span class="brand-mark">BCM</span><span class="brand-name">Borneo Cultures<br>Museum</span></a>
+<nav id="site-nav" class="site-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="exhibitions.html">Exhibitions</a></li><li><a href="activities.html">Activities</a></li><li><a href="visit.html">Visit</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li><a class="nav-book" href="booking.html">Book Tickets</a></li></ul></nav>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr">Open menu</span><span class="bars" aria-hidden="true"></span></button>
+</div></header>
+<main id="main">
+<section class="page-hero short">
+<!-- INSERT MEDIA: page banner. Replace contact-museum.jpg with your own wide photograph (landscape, at least 1920x1080). -->
+<figure class="media r-fill " data-ph="Image: contact-museum.jpg"><img src="contact-museum.jpg" alt="Museum entrance" width="1920" height="1080" decoding="async"></figure>
+<div class="hero-inner container"><h1>Contact Us</h1><p class="lead">Questions about visiting, groups or learning programmes.</p></div></section>
+<section class="section"><div class="container grid">
+<div class="col-5 reveal"><h2>Museum details.</h2>
+<div class="info-grid" style="grid-template-columns:1fr">
+<div class="info-item"><h4>Address</h4><p>Borneo Cultures Museum<br>Jalan Tun Abang Haji Openg<br>93400 Kuching, Sarawak, Malaysia</p><p><a href="https://www.google.com/maps/search/?api=1&query=Borneo+Cultures+Museum+Kuching" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></p></div>
+<div class="info-item"><h4>Telephone</h4><p>+6082-315 814</p><p class="hint">From the Sarawak Tourism Board listing.</p></div>
+<div class="info-item"><h4>Email</h4><p><a href="mailto:museum@sarawak.gov.my">museum@sarawak.gov.my</a></p></div>
+<div class="info-item"><h4>Online</h4><p><a href="https://museum.sarawak.gov.my" target="_blank" rel="noopener noreferrer">museum.sarawak.gov.my</a></p><p><a href="https://www.facebook.com/borneoculturesmuseum" target="_blank" rel="noopener noreferrer">Facebook</a></p></div></div></div>
+<div class="col-6 reveal" style="grid-column-start:7"><h2>Submit an Enquiry</h2>
+<p class="demo-banner" role="note">Demonstration form. Messages are validated in your browser only. Nothing is sent to the museum.</p>
+<form id="contact-form" novalidate aria-label="Contact enquiry form (demonstration)">
+<div class="field"><label for="c-name">Full name <span class="req" aria-hidden="true">*</span></label><input type="text" id="c-name" autocomplete="name" placeholder="Your full name" data-rule="required" data-label="your full name"><p class="error" id="c-name-err" role="alert"></p></div>
+<div class="form-grid"><div class="field"><label for="c-email">Email address <span class="req" aria-hidden="true">*</span></label><input type="email" id="c-email" autocomplete="email" placeholder="name@example.com" data-rule="required email" data-label="your email address"><p class="error" id="c-email-err" role="alert"></p></div>
+<div class="field"><label for="c-phone">Phone number (optional)</label><input type="tel" id="c-phone" autocomplete="tel" placeholder="+60 12-345 6789" data-rule="phone" data-label="your phone number"><p class="error" id="c-phone-err" role="alert"></p></div></div>
+<div class="field"><label for="c-subject">Nature of enquiry <span class="req" aria-hidden="true">*</span></label><select id="c-subject" data-rule="required" data-label="a subject">
+<option value="">Please select</option>
+<option>General information</option>
+<option>Group or school visit</option>
+<option>Educational programmes</option>
+<option>Tickets and admission</option>
+<option>Feedback</option>
+</select><p class="error" id="c-subject-err" role="alert"></p></div>
+<div class="field"><label for="c-message">Message <span class="req" aria-hidden="true">*</span></label><textarea id="c-message" rows="6" placeholder="Please describe your enquiry (at least 20 characters)." data-rule="required min20" data-label="your message"></textarea><p class="error" id="c-message-err" role="alert"></p></div>
+<button class="btn" type="submit">Submit Enquiry<span class="chev" aria-hidden="true"></span></button>
+<div class="result" id="contact-result" role="status" hidden></div></form></div></div></section>
+
+<nav class="next" aria-label="Continue exploring"><div class="container"><h2>Continue exploring</h2><div class="next-grid"><a href="exhibitions.html"><h3>Explore the galleries</h3><p>Rivers, nature, change and objects across four themes.</p></a><a href="activities.html"><h3>Join in and learn</h3><p>School, university, family and group visits.</p></a><a href="visit.html"><h3>Plan your visit</h3><p>Opening hours, admission, directions and answers.</p></a></div></div></nav>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="foot-grid">
+<div><p class="foot-brand">Borneo Cultures<br>Museum</p><p>Jalan Tun Abang Haji Openg,<br>93400 Kuching, Sarawak, Malaysia</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Borneo+Cultures+Museum+Kuching" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></p></div>
+<div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="exhibitions.html">Exhibitions</a></li><li><a href="activities.html">Activities</a></li><li><a href="visit.html">Visit</a></li><li><a href="booking.html">Book Tickets</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Contact</h4><p>Telephone: +6082-315 814</p><p>Email: <a href="mailto:museum@sarawak.gov.my">museum@sarawak.gov.my</a></p>
+<p>Official website: <a href="https://museum.sarawak.gov.my" target="_blank" rel="noopener noreferrer">museum.sarawak.gov.my</a></p>
+<p>Social: <a href="https://www.facebook.com/borneoculturesmuseum" target="_blank" rel="noopener noreferrer">Facebook</a></p></div>
+</div>
+<div class="disclaimer"><p><strong>Academic disclaimer.</strong> This website was developed as an academic project for IMD318. It is an unofficial student-developed website and is not affiliated with or operated by Borneo Cultures Museum.</p><p>© 2026 IMD318 group project. Photographs, video and official facts belong to their respective owners.</p></div>
+</div></footer>
+<button class="to-top" type="button" aria-label="Back to top"></button>
+</body>
+</html>
